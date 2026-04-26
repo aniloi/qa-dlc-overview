@@ -1,5 +1,5 @@
 ---
-theme: ../slidev-theme-drivewealth-basic
+theme: ./slidev-theme-drivewealth-basic
 title: QA-DLC Workflows
 info: |
   ## QA-DLC Workflows

@@ -1,0 +1,146 @@
+/* DriveWealth Brand Colors */
+:root {
+  --dw-yellow: #FFCC40;
+  --dw-black: #000000;
+  --dw-white: #FFFFFF;
+  --dw-blue: #2452F2;
+  --dw-green: #7AC843;
+  --dw-orange: #FF921E;
+  --dw-purple: #91A8F8;
+  --dw-gray-light: #F5F6F8;
+  --dw-gray-dark: #3E434C;
+  --dw-yellow-light: #FFEFC2;
+  --dw-blue-light: #E5E9F6;
+  --dw-green-light: #D5E5D7;
+
+  --slidev-theme-primary: var(--dw-yellow);
+}
+
+/* Base typography */
+.slidev-layout {
+  font-family: 'Inter', Arial, sans-serif;
+  color: var(--dw-black);
+}
+
+.slidev-layout h1,
+.slidev-layout h2,
+.slidev-layout h3 {
+  font-family: 'Inter', Arial, sans-serif;
+  font-weight: 700;
+}
+
+/* Cover layout */
+.slidev-layout.cover {
+  @apply h-full grid relative overflow-hidden;
+  background-color: var(--dw-black);
+  color: var(--dw-white);
+
+  h1 {
+    @apply text-6xl leading-tight mb-4;
+    font-weight: 700;
+    color: var(--dw-white);
+  }
+
+  h1 + p {
+    @apply opacity-70 text-xl mb-4;
+    color: var(--dw-white);
+  }
+
+  p + h2,
+  ul + h2,
+  table + h2 {
+    @apply mt-10;
+  }
+}
+
+/* Intro / section divider layout */
+.slidev-layout.intro {
+  @apply h-full grid relative overflow-hidden;
+  background-color: var(--dw-yellow);
+  color: var(--dw-black);
+
+  h1 {
+    @apply text-6xl leading-tight mb-4;
+    font-weight: 700;
+    color: var(--dw-black);
+  }
+
+  h1 + p {
+    @apply opacity-70 text-xl mb-4;
+  }
+
+  p + h2,
+  ul + h2,
+  table + h2 {
+    @apply mt-10;
+  }
+}
+
+/* Default layout */
+.slidev-layout.default {
+  @apply h-full flex flex-col relative overflow-hidden;
+  background-color: var(--dw-white);
+  color: var(--dw-black);
+
+  h1 {
+    @apply text-4xl font-bold mb-6;
+    color: var(--dw-black);
+  }
+
+  h2 {
+    @apply text-2xl font-bold mb-4;
+    color: var(--dw-gray-dark);
+  }
+
+  p, li {
+    @apply text-lg leading-relaxed;
+  }
+
+  a {
+    color: var(--dw-blue);
+    @apply underline;
+  }
+
+  code {
+    background-color: var(--dw-gray-light);
+    @apply px-1 rounded text-sm;
+  }
+}
+
+/* Section layout */
+.slidev-layout.section {
+  @apply h-full grid relative overflow-hidden;
+  background-color: var(--dw-yellow);
+  color: var(--dw-black);
+
+  h1 {
+    @apply text-7xl font-bold leading-tight;
+    color: var(--dw-black);
+  }
+
+  p {
+    @apply text-2xl mt-4 opacity-70;
+  }
+}
+
+/* Code blocks — dark background for readability on light theme */
+.slidev-layout pre.shiki {
+  background-color: #1a1a1a !important;
+  border-radius: 6px;
+}
+
+.slidev-layout pre.shiki code {
+  background-color: transparent !important;
+}
+
+/* Two-cols layout */
+.slidev-layout.two-cols {
+  @apply h-full grid gap-8 relative overflow-hidden;
+  grid-template-columns: 1fr 1fr;
+  background-color: var(--dw-white);
+  color: var(--dw-black);
+
+  h1 {
+    @apply text-4xl font-bold mb-6 col-span-2;
+  }
+}
