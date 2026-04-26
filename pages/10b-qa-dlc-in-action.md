@@ -42,4 +42,10 @@ Real tickets tested using the QA-DLC workflow
 
 <!--
 Concrete examples of QA-DLC being used on real tickets — a story, an epic, and a bug fix.
+
+CLM-4801 - required a new stepdef for calculating the total buys + commissions and sells - commissions were each posted as separate fintrans on customer account once a wallet partner settled their reconciliation report
+
+CLM-5196 - required a new Grafana/Loki utility class and step definition for validating deposit events of type ACH now contained depositBuyingPowerHoldExpires and seasoningPeriodExpires dates, as well as the statusPhase for if Buying Power is being held, or CAFT and CAFW is granted
+
+CLM-5207 - required no new step definitions. The JIRA mentioned did not mention any specific redemption types, but once the agent scanned the code base and found redemption feature files with relevant test cases it knew to cover scenarios for ACH, WIRE, Bulk Funding and Cash Transfer.
 -->
