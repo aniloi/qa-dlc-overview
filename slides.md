@@ -57,6 +57,10 @@ src: ./pages/10-mcp-integration.md
 ---
 
 ---
+src: ./pages/10b-qa-dlc-in-action.md
+---
+
+---
 src: ./pages/11-quick-start.md
 ---
 
