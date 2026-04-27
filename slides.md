@@ -61,6 +61,10 @@ src: ./pages/10b-qa-dlc-in-action.md
 ---
 
 ---
+src: ./pages/10c-tips.md
+---
+
+---
 src: ./pages/11-quick-start.md
 ---
 

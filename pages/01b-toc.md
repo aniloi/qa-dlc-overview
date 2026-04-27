@@ -57,10 +57,14 @@ layout: default
   </div>
   <div class="flex items-center gap-3">
     <span class="text-[#2452F2] font-bold w-5">12</span>
-    <span>Quick Start</span>
+    <span>Tips for Best Results</span>
   </div>
   <div class="flex items-center gap-3">
     <span class="text-[#2452F2] font-bold w-5">13</span>
+    <span>Quick Start</span>
+  </div>
+  <div class="flex items-center gap-3">
+    <span class="text-[#2452F2] font-bold w-5">14</span>
     <span>Get Started</span>
   </div>
 </div>
