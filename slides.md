@@ -69,5 +69,9 @@ src: ./pages/11-quick-start.md
 ---
 
 ---
+src: ./pages/11b-ai-assisted-setup.md
+---
+
+---
 src: ./pages/12-get-started.md
 ---
