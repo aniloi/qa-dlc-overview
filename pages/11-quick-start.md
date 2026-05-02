@@ -6,12 +6,18 @@ Up and running in 3 steps
 
 <div>
 
+<v-click>
+
 ### 1. Download & Extract
 
 ```bash
 # From GitHub Releases
 unzip qa-dlc-workflows-v1.0.0.zip
 ```
+
+</v-click>
+
+<v-click>
 
 ### 2. Install for your agent
 
@@ -26,9 +32,13 @@ cp qa-dlc-rules/qa-dlc-core/core-workflow.md QA-CLAUDE.md
 cp -r qa-dlc-rules/qa-dlc-rule-details/ .qa-dlc-rule-details/
 ```
 
+</v-click>
+
 </div>
 
 <div>
+
+<v-click>
 
 ### 3. Trigger the workflow
 
@@ -36,7 +46,11 @@ cp -r qa-dlc-rules/qa-dlc-rule-details/ .qa-dlc-rule-details/
 Using QA-DLC, write feature files for CLM-123
 ```
 
-<div v-click class="mt-4 space-y-1 text-sm">
+</v-click>
+
+<v-click>
+
+<div class="mt-4 space-y-1 text-sm">
 
 **The AI will automatically:**
 
@@ -49,6 +63,8 @@ Using QA-DLC, write feature files for CLM-123
 - Write each `.feature` file one at a time
 
 </div>
+
+</v-click>
 
 </div>
 
